@@ -1,0 +1,25 @@
+{
+  "name": "telegram-media-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "lint": "eslint src test",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "wrangler deploy --dry-run"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^22.15.30",
+    "eslint": "^10.17.0",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.79.0",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.20.0"
+  }
+}
